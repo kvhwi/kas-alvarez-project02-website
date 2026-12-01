@@ -81,10 +81,6 @@ daysTag.addEventListener("click", event => {
         bookTourButton.type = "button";
         bookTourButton.textContent = "BOOK TOUR";
         bookTourButton.classList.add("book-tour-button");
-        bookTourButton.style.display = "block";
-        bookTourButton.style.marginLeft = "auto";
-        bookTourButton.style.alignSelf = "center";
-        bookTourButton.style.color = "#002066";
         bookTourButton.addEventListener("click", () => {
             window.alert("Booked successfully. We can't wait to see you there!");
         });
